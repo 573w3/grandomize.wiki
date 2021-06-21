@@ -8,7 +8,7 @@ Run `npm run build` to create the dist folder and make an npm publish dry run.
 
 # Deploy
 
-Requires authenticated user for the [NPM package](https://www.npmjs.com/package/grandomize). Recommended way is adding an authentication token (`//registry.npmjs.org/:_authToken={TOKEN}`) in an _.npmrc_ file.
+Requires authenticated user for the [NPM package](https://www.npmjs.com/package/grandomize). Recommended way is adding an authentication token `//registry.npmjs.org/:_authToken={TOKEN}` in an _.npmrc_ file.
 
 Run `npm publish`. 
 
