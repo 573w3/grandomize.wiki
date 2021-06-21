@@ -1,3 +1,7 @@
+# Technical Specification
+
+Node application written with CommonJS modules and no dependencies. 
+
 # Repository
 
 Version controlled with Git in GitHub. 
